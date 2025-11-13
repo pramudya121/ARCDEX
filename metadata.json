@@ -1,0 +1,5 @@
+{
+  "name": "ARC Testnet DEX",
+  "description": "A simple and classic Decentralized Exchange (DEX) built on the ARC Testnet. It supports MetaMask and OKX wallets, allowing users to swap tokens, provide liquidity, and view their transaction history.",
+  "requestFramePermissions": []
+}
